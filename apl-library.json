@@ -1,20 +1,21 @@
 {
- "name": "graphframes_py",
- "package": "graphframes-py",
- "version": "1.0.0",
- "title": "مكتبة graphframes_py للغة APL",
- "description": "مكتبة graphframes للغة APL. كلمات عربية للغة APL تلف حزمة graphframes.",
- "entry": "graphframes_py_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "graphframes-py"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "graphframes_py"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-graphframes_py"
+  "name": "graphframes_py",
+  "package": "graphframes-py",
+  "version": "1.0.0",
+  "title": "مكتبة graphframes_py للغة APL",
+  "description": "مكتبة graphframes للغة APL. كلمات عربية للغة APL تلف حزمة graphframes. pyspark (~300 MB)",
+  "entry": "graphframes_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "graphframes-py",
+    "pyspark"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "graphframes_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-graphframes_py"
 }
